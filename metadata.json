@@ -1,0 +1,5 @@
+{
+  "name": "XTREAM Web Player",
+  "description": "Um reprodutor IPTV moderno, do lado do cliente, que utiliza o protocolo da API Xtream Codes com suporte para streaming HLS.",
+  "requestFramePermissions": []
+}
